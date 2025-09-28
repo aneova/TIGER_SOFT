@@ -1,0 +1,22 @@
+# ROOT data
+*.root
+
+# ROOT dictionaries/PCM
+*.pcm
+dict.cxx
+*_rdict.pcm
+
+# Build artifacts
+*.o
+*.so
+*.a
+*.d
+app
+
+# Misc
+.build/
+build/
+cmake-build-*/
+*.swp
+*.tmp
+.DS_Store
